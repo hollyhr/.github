@@ -28,12 +28,12 @@ record.
 | [`hollyhr‑mcp`](https://github.com/hollyhr/hollyhr-mcp) | Connect compatible MCP clients to HollyHR's hosted server, with setup, scopes and governed-write safety. |
 | [`hollyhr‑api‑examples`](https://github.com/hollyhr/hollyhr-api-examples) | Run practical REST API, webhook and MCP examples, including confirmation-gated time-off decisions. |
 | [`hollyhr‑api‑client`](https://github.com/hollyhr/hollyhr-api-client) | Use the TypeScript SDK or inspect the versioned OpenAPI 3.1 contract. |
+| [`hollyhr‑n8n`](https://github.com/hollyhr/hollyhr-n8n) | Add HollyHR to your n8n workflows with the official nodes. |
 | [`awesome‑hr`](https://github.com/hollyhr/awesome-hr) | Explore a maintained collection of HR, employment and people-technology resources. |
 
-API and MCP reads are available on every plan. Standard and Plus include
-governed writes. System Admins explicitly grant each scope, and MCP mutations
-retain human confirmation, auditable activity and HollyHR's emergency safety
-switch.
+Reading and making changes through the API and MCP work on every plan. System
+Admins choose what each API key can do, AI apps ask you to confirm each change,
+and every change shows in HollyHR's activity.
 
 ### Developer resources
 
@@ -41,7 +41,6 @@ switch.
 [OpenAPI](https://developers.hollyhr.com/openapi.v1.yaml) ·
 [npm SDK](https://www.npmjs.com/package/@hollyhr/api-client) ·
 [Postman](https://www.postman.com/hollyhr/hollyhr-public-api/overview) ·
-[Smithery](https://smithery.ai/servers/hollyhr/hollyhr) ·
 [Status](https://status.hollyhr.com) ·
 [Security](https://github.com/hollyhr/.github/security/policy)
 
