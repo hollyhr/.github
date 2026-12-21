@@ -13,9 +13,12 @@
   <a href="https://developers.hollyhr.com/mcp">MCP setup</a>
 </p>
 
-HollyHR brings people records, time off, documents and onboarding into one
-dependable place. Ask Holly, the public API and hosted MCP server are normal
-product capabilities, not enterprise add-ons.
+HollyHR is HR software for UK small businesses and charities: people records,
+holiday, sickness, documents, e-signing, onboarding and reviews. Plus adds
+hiring, timesheets, expenses and goals. See
+[plans and prices](https://www.hollyhr.com/pricing).
+
+Ask Holly, the public API and the hosted MCP server come with every plan.
 
 Teams can use HollyHR directly, connect their existing tools, or let an
 authorised AI assistant work through the same permissioned and auditable HR
@@ -28,6 +31,7 @@ record.
 | [`hollyhr‑mcp`](https://github.com/hollyhr/hollyhr-mcp) | Connect compatible MCP clients to HollyHR's hosted server, with setup, scopes and governed-write safety. |
 | [`hollyhr‑api‑examples`](https://github.com/hollyhr/hollyhr-api-examples) | Run practical REST API, webhook and MCP examples, including confirmation-gated time-off decisions. |
 | [`hollyhr‑api‑client`](https://github.com/hollyhr/hollyhr-api-client) | Use the TypeScript SDK or inspect the versioned OpenAPI 3.1 contract. |
+| [`hollyhr‑go`](https://github.com/hollyhr/hollyhr-go) | Use the Go SDK for the public API. |
 | [`hollyhr‑n8n`](https://github.com/hollyhr/hollyhr-n8n) | Add HollyHR to your n8n workflows with the official nodes. |
 | [`awesome‑hr`](https://github.com/hollyhr/awesome-hr) | Explore a maintained collection of HR, employment and people-technology resources. |
 
